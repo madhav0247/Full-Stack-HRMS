@@ -36,7 +36,7 @@ public class EmployeeRestController {
     // Expose endpoint to add new employee
     @PostMapping("/employees")
     public Employee addEmployee(@RequestBody Employee theEmployee){
-        // also just in case they pass an Id in JSON... set it to 0
+        // also just in case they pass an ID in JSON... set it to 0
         // this is to force save of new item...instead of update
 
         theEmployee.setId(0);
