@@ -166,31 +166,6 @@ Typical endpoints include:
 
 ---
 
-## 🐳 Docker
-
-Run the application using Docker:
-
-```bash
-docker-compose up --build
-```
-
----
-
-## 📸 Screenshots
-
-Add screenshots here.
-
-Example:
-
-```text
-screenshots/
-│── dashboard.png
-│── employee-list.png
-│── add-employee.png
-```
-
----
-
 ## 🚀 Future Enhancements
 
 * User Authentication
